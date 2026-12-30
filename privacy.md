@@ -68,7 +68,7 @@ If you think we have not handled your data properly, you can complain to the dat
 
 ## Children
 
-The game is not directed to children under 16. If you are under 16, please choose **Decline**: we do not want to collect your data. If you are a parent or guardian and think that your child accepted, use **Delete my data** in the game or write to us, and we will help you delete it.
+The game is not directed to children under 14. If you are under 14, please choose **Decline**: we do not want to collect your data. If you are a parent or guardian and think that your child accepted, use **Delete my data** in the game or write to us, and we will help you delete it.
 
 ## Changes
 
